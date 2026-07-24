@@ -1,0 +1,15 @@
+---
+- name: Patch Windows Systems
+  hosts: windows
+  gather_facts: no
+
+
+  tasks:
+    - name: Install Windows Updates
+      ansible.windows.win_updates:
+        category_names:
+          - CriticalUpdates
+          - SecurityUpdates
+          - UpdateRollups
+        reboot: yes
+

@@ -1,0 +1,27 @@
+---
+- name: Patch Linux Systems
+  hosts: linux
+  become: yes
+  gather_facts: yes
+
+  
+  tasks:
+
+  
+    - name: Update Ubuntu package cache
+      ansible.builtin.apt:
+        update_cache: yes
+      when: ansible_distribution == "Ubuntu"
+
+  
+    - name: Upgrade Ubuntu packages
+      ansible.builtin.apt:
+        upgrade: dist
+      when: ansible_distribution == "Ubuntu"
+
+
+    - name: Update Rocky Linux packages
+      ansible.builtin.dnf:
+        name: "*"
+        state: latest
+      when: ansible_distribution == "Rocky"

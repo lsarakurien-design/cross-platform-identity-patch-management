@@ -1,0 +1,31 @@
+Cross-Platform Identity and Patch Management Lab
+Patch Compliance Report
+
+Report Date: July 24, 2026
+
+Managed Systems
+
+1. Ubuntu Client
+   Status: Successfully Connected
+   Patch Status: Completed
+   Result: Success
+
+2. Rocky Linux Client
+   Status: successfully Connected
+   Patch Status: Completed
+   Result: Success
+
+3. Windows 11 Client
+   Status: Successfully Connected
+   Patch Status: Checked for Updates
+   Result: Success (No applicable updates found)
+
+Overall Compliance
+
+Ubuntu Client        : Compliant
+Rocky Linux Client   : Compliant
+Windows 11 client    : Compliant
+
+
+Overall Result:
+All managed endpoints were successfully managed through Ansible using centralized authentication provided by the Samba Active Directory Domain Controller.
